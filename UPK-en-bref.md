@@ -8,7 +8,9 @@ UPK (acronyme de **Unity Pokemon Kit**) est un ensemble d'outils permettant la r
 
 ## Sommaire
 
-* [Equipe actuelle](## Equipe actuelle)
+* [Equipe actuelle](#equipe-actuelle)
+
+***
 
 ## Equipe actuelle
 
