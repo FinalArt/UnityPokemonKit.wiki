@@ -22,7 +22,7 @@ Dans la méthodologie Scrum, il existe trois entités principales distinctes :
 * Le **Scrum Master** s’assurant que la méthodologie est correctement appliquée
 
 Toutefois, nous avons dû adapter cette organisation à nos propres besoins, comme le recommande le Manifeste Agile c'est ce que l'on appelle une *scrumayonnaise*). Ainsi, dans UPK : 
-* Le **Product Owner** spécifie les fonctionnalités, les éléments graphiques, les comportements, les données à implémenter. De plus, il s'assure de la conformité et du bon fonctionnement du travail réalisé par les *créateurs*
+* Le **Product Owner** spécifie les fonctionnalités, les éléments graphiques, les comportements, les données à implémenter. De plus, il s'assure de la conformité et du bon fonctionnement du travail réalisé par les *créateurs*. Dans l'idéal, ses compétences techniques doivent être limitées (il doit penser *fonctionnel* et non *développement*) et il doit disposer de solides connaissances métier (un savoir faire dans la création de jeux vidéos Pokémon).
 * Les **Créateurs** (les *Développeurs* dans Scrum) ne sont pas chargés uniquement du code, mais peuvent travailler aussi bien sur de la programmation, de la mise en scène, de la création graphique 2D/3D ou sonore, de la réalisation de tutoriels écrits ou filmés et de la maintenance de données.
 * Le **Scrum Master** fait partie des créateurs, mais à une vue d'ensemble sur le projet ainsi que des aptitudes à comprendre et travailler sur l'intégralité des domaines liés au projet. Il gère l'équipe, tout en assurant un maximum de liberté individuel, et s'assure du bon fonctionnement de la méthodologie.
 
