@@ -3,4 +3,5 @@
  * [L'équipe actuelle](L'équipe-actuelle)
 * [Le cadre de développement](Le-cadre-de-développement)
  * [L'organisation du travail](L'organisation-du-travail)
+ * [La réalisation du travail](La-réalisation-du-travail)
  * [L'architecture logicielle](L'architecture-logicielle)
