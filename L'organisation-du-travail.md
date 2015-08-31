@@ -2,10 +2,7 @@ Le projet UPK emploie la méthodologie Agile Scrum, empruntée au monde professi
 
 ### Qu'est ce qu'une méthodologie Agile ?
 
-Une méthodologie dite **Agile** définit un cadre de gestion de projet qui se
-veut plus pragmatique qu’une méthode de développement traditionnelle (comme
-le **Cycle en V**). En effet, elle raisonne avant tout **produit** et non **projet**,
-avec un processus de développement itératif et incrémental.
+Une méthodologie dite **Agile** définit un cadre de gestion de projet qui se veut plus pragmatique qu’une méthode de développement traditionnelle (comme le *Cycle en V*). En effet, elle raisonne avant tout *produit* et non *projet*, avec un processus de développement itératif et incrémental.
 
 Il existe un certain nombre de méthodologies Agiles, dont voici une liste non exhaustive : 
 * Rapid Application Development (RAD, 1991)
@@ -15,21 +12,19 @@ Il existe un certain nombre de méthodologies Agiles, dont voici une liste non e
 * Adaptive software development (ASD, 2000)
 * Crystal clear (2004)
 
-L’équipe de développement UPK emploie la méthodologie Agile
-**Scrum**, qui permet une certaine flexibilité face à l’évolution des priorités et des
-besoins de l'utilisateur.
+L’équipe de développement UPK emploie la méthodologie Agile **Scrum**, qui permet une certaine flexibilité face à l’évolution des priorités et des besoins de l'utilisateur.
 
 ### Quels sont les acteurs de Scrum ? Quelles sont leurs attributions ?
 
 Dans la méthodologie Scrum, il existe trois entités principales distinctes : 
 * Le **Product Owner** spécifiant les fonctionnalités à implémenter.
-* Les **développeurs** transformant les besoins exprimés en fonctionnalités concrètes
+* Les **Développeurs** transformant les besoins exprimés en fonctionnalités concrètes
 * Le **Scrum Master** s’assurant que la méthodologie est correctement appliquée
 
 Toutefois, nous avons dû adapter cette organisation à nos propres besoins, comme le recommande le Manifeste Agile c'est ce que l'on appelle une *scrumayonnaise*). Ainsi, dans UPK : 
-* Le **Product Owner** spécifie les fonctionnalités, les éléments graphiques, les comportements, les données à implémenter. De plus, il s'assure de la conformité et du bon fonctionnement du travail réalisé par les *développeurs*
-* Les **développeurs** ne sont pas chargés uniquement du code, mais peuvent travailler aussi bien sur de la programmation, de la mise en scène, de la création graphique 2D/3D ou sonore, de la réalisation de tutoriels écrits ou filmés et de la maintenance de données.
-* Le **Scrum Master** fait partie des développeurs, mais à une vue d'ensemble sur le projet ainsi que des aptitudes à comprendre et travailler sur l'intégralité des domaines liés au projet. Il gère l'équipe, tout en assurant un maximum de liberté individuel, et s'assure du bon fonctionnement de la méthodologie.
+* Le **Product Owner** spécifie les fonctionnalités, les éléments graphiques, les comportements, les données à implémenter. De plus, il s'assure de la conformité et du bon fonctionnement du travail réalisé par les *créateurs*
+* Les **Créateurs** (les *Développeurs* dans Scrum) ne sont pas chargés uniquement du code, mais peuvent travailler aussi bien sur de la programmation, de la mise en scène, de la création graphique 2D/3D ou sonore, de la réalisation de tutoriels écrits ou filmés et de la maintenance de données.
+* Le **Scrum Master** fait partie des créateurs, mais à une vue d'ensemble sur le projet ainsi que des aptitudes à comprendre et travailler sur l'intégralité des domaines liés au projet. Il gère l'équipe, tout en assurant un maximum de liberté individuel, et s'assure du bon fonctionnement de la méthodologie.
 
 ### Principe de fonctionnement
 
@@ -37,7 +32,7 @@ Toutefois, nous avons dû adapter cette organisation à nos propres besoins, com
 En début de projet, une liste des fonctionnalités à implémenter est établie : c’est le **backlog du produit**. Ce dernier est complété au fur et à mesure de l'avancement du projet. Chaque fonctionnalité se voit donner une importance définie de manière relative par rapport aux autres. *Ex : une fonctionnalité avec une importance de "2" est plus importante qu'une fonctionnalité avec une importance de "1".*
 
 #### Sprint
-Le développement prend place dans ce qu’on nomme un **sprint** : une période comprise normalement entre 2 et 4 semaines, que l’on répète jusqu’à la fin du projet. L'équipe d'UPK a fait le choix de fixer les sprints à 4 semaines, soit 1 mois : l'absence de synchronisme entre les développeurs ne permet pas des sprints trop fréquents (il faut que chacun est le temps d'effectuer son travail, quand il le peut).
+Le développement prend place dans ce qu’on nomme un **sprint** : une période comprise normalement entre 2 et 4 semaines, que l’on répète jusqu’à la fin du projet. L'équipe d'UPK a fait le choix de fixer les sprints à 4 semaines, soit 1 mois : l'absence de synchronisme entre les créateurs ne permet pas des sprints trop fréquents (il faut que chacun est le temps d'effectuer son travail, quand il le peut).
 
 #### Backlog sprint
 À chaque début de sprint, un ensemble de fonctionnalités issues du backlog produit sont sélectionnées, selon leur ordre de priorité, pour être traitées dans ce sprint : c'est **le backlog du sprint**. Chaque fonctionnalité devient une **histoire** sous la forme d'un **ticket** (détaillés [ici](La-réalisation-du-travail)). Enfin, à chaque fin de sprint, un produit potentiellement livrable est mis à disposition du client. Cette version doit apporter la plus grande valeur métier possible.
@@ -47,7 +42,7 @@ Le développement prend place dans ce qu’on nomme un **sprint** : une période
 </div>
 
 #### Scrums (mélées)
-La méthodologie Scrum s'appuie sur un travail journalier, dans un contexte professionnel. Toutefois, étant donné les occupations de chacun, il est nécessaire d'adapter son fonctionnement. Ainsi, les développeurs peuvent travailler quand bon leur semble durant toute la semaine. En revanche, des **mêlées** (*scrum* en anglais) hebdomadaires (et non pas quotidiennes comme définit par la méthodologie) se tiendront le weekend. Durant ces dernières, chacun devra prendre parole à tour de rôle afin de : 
+La méthodologie Scrum s'appuie sur un travail journalier, dans un contexte professionnel. Toutefois, étant donné les occupations de chacun, il est nécessaire d'adapter son fonctionnement. Ainsi, les créateurs peuvent travailler quand bon leur semble durant toute la semaine. En revanche, des **mêlées** (*scrum* en anglais) hebdomadaires (et non pas quotidiennes comme définit par la méthodologie) se tiendront le weekend. Durant ces dernières, chacun devra prendre parole à tour de rôle afin de : 
 * Présenter ce qu'il a fait cette semaine
 * Les problèmes qu'il a rencontré et les potentielles solutions envisagées
 * Ce qu'il a prévu de faire pour la semaine suivante
@@ -59,7 +54,7 @@ De telles réunions sont très importantes afin que chacun puisse suivre l'avanc
 * Généralement, le Scrum Master passe en dernier pour présenter sa partie, mais aussi pour faire un point sur l'avancée du projet et les événements importants survenus. 
 
 #### Rétrospectives
-Enfin, il se tiendra après la fin de chaque sprint une **rétrospective de sprint** où toute l'équipe (Product Owner, Scrum Master et développeurs) complétera à la façon d'un brainstorming un ensemble de catégories : 
+Enfin, il se tiendra après la fin de chaque sprint une **rétrospective de sprint** où toute l'équipe (Product Owner, Scrum Master et créateurs) complétera à la façon d'un brainstorming un ensemble de catégories : 
 * Ce qu'il faut *arrêter*
 * Ce qu'il faut *diminuer*
 * Ce qu'il faut *garder*
@@ -72,7 +67,7 @@ Une fois le brainstorming finit, deux éléments dans chaque catégorie seront s
 
 Les méthodes agiles prônent 4 valeurs fondamentales (entre parenthèses, les citations du manifeste) :
 
-* **L'équipe** (« Les individus et leurs interactions, plus que les processus et les outils ») : dans l'optique agile, l'équipe est bien plus importante que les outils (structurants ou de contrôle) ou les procédures de fonctionnement. Il est préférable d'avoir une équipe soudée et qui communique, composée de développeurs (éventuellement à niveaux variables), plutôt qu'une équipe composée d'experts fonctionnant chacun de manière isolée. La communication est une notion fondamentale.
+* **L'équipe** (« Les individus et leurs interactions, plus que les processus et les outils ») : dans l'optique agile, l'équipe est bien plus importante que les outils (structurants ou de contrôle) ou les procédures de fonctionnement. Il est préférable d'avoir une équipe soudée et qui communique, composée de développeurs/ créateurs (éventuellement à niveaux variables), plutôt qu'une équipe composée d'experts fonctionnant chacun de manière isolée. La communication est une notion fondamentale.
 * **L'application** (« Des logiciels opérationnels, plus qu'une documentation exhaustive ») : il est vital que l'application fonctionne. Le reste, et notamment la documentation technique, est une aide précieuse mais non un but en soi. Une documentation précise est utile comme moyen de communication. La documentation représente une charge de travail importante, mais peut pourtant être néfaste si elle n'est pas à jour. Il est préférable de commenter abondamment le code lui-même, et surtout de transférer les compétences au sein de l'équipe (on en revient à l'importance de la communication).
 * **La collaboration** (« La collaboration avec les clients, plus que la négociation contractuelle ») : le client doit être impliqué dans le développement. On ne peut se contenter de négocier un contrat au début du projet, puis de négliger les demandes du client. Le client doit collaborer avec l'équipe et fournir un compte rendu continu sur l'adéquation du logiciel avec ses attentes.
 * **L'acceptation du changement** (« L'adaptation au changement, plus que le suivi d'un plan ») : la planification initiale et la structure du logiciel doivent être flexibles afin de permettre l'évolution de la demande du client tout au long du projet. Les premières livraisons du logiciel vont souvent provoquer des demandes d'évolution.
