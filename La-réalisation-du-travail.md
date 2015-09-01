@@ -82,7 +82,7 @@ Un seul parmi ceux ci-dessous peut être choisi.
 Le créateur du ticket est libre de choisir un ou plusieurs domaines concernés : 
 * **Code** : programmation d'un système ou d'un script
 * **Graphic** : interfaces ou sprites (2D)
-* **Model** : models ouanimations (3D)
+* **Model** : models ou animations (3D)
 * **Music** : musiques ou sons
 * **Map** : maps scénarisées
 * **Data** : manipulation de données ou mise en place de stratégies de combat
