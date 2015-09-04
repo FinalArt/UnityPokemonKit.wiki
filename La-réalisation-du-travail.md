@@ -21,20 +21,7 @@ A sa création, une histoire ne doit pas être assigné. Seul un créateur peut 
 Une fois qu'un créateur s'est assigné un ticket, il doit s'en chargé jusqu'à ce que le travail soit terminé. Il peut soit commiter son travail étape par étape, soit d'un seul coup une fois ce dernier complètement terminé. Dans tous les cas, le titre du commit doit comporter obligatoire au tout début le numéro du ticket entre crochet. Exemple : 
 > [#3] Optimisation de l'algo de capture de pokémons.
 
-De plus, après chaque commit, le créateur doit ajouter un commentaire dans le ticket attitré respectant la mise en page suivante : 
-> [@short_hash_commit] Titre du commit
-> - Texte du commit
-
-Exemple : 
-> [@a3c1d85] Gestion des messages sur objets
-> - Importation du model d'arbre coupable
-> - Création d'un nouveau skin pour les messages d'objets
-> - Généralisation du script Speak en Message : Message gère tous les messages affichables, Speak hérite de Message et redéfinit la méthode Look (pour que les deux protagonistes se regardent)
-> - Initialisation des valeurs avancées directement dans les scripts Speak et Message
-> - Résolution d'un bug prenant en compte les balises HTML dans la taille d'un mot, et donc faisant des aberrations de saut de ligne
-
-Attention, chaque commit est identifié de manière unique par son **hash**. Normallement, ce dernier est relativement long (ex : *a3c1d858f653d1b9512ecd854830dce621074a4e*), mais GitHub vous propose souvent une version raccourcit de ce dernier (ex : *a3c1d85*). Ce version offre les mêmes possibilités et est plus simple à utiliser : merci donc d'employer celle-ci ! Vous pouvez accéder à un commit en connaissant son *hash* ou *short hash* avec l'URL : 
-> https://github.com/FinalArt/UnityPokemonKit/commit/hash_ou_short_hash_sans_@
+Ne pas oublier de changer le statut d'avancement du ticket si besoin !
 
 A l'issue d'un test, la personne qui a testé doit également écrire un commentaire en renseignant le commit de la version d'UDK qu'elle possède et avec la mise en page suivante : 
 > **Accepted** ou **Rejected** | Testé en version_sprint sur [@short_hash_commit] 
